@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: kafkaStringProducer
+  kafka:
+    bootstrap-servers: localhost:9092
+
+app:
+  kafka:
+    topic: my-test-topic-20
+    partitions: 3
+    replication-factor: 1
+    retention-ms: 604800000   # 7 days in milliseconds
+    max-burst-size: 300000
